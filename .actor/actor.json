@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "github-oss-radar-scraper",
+  "title": "GitHub Trending AI & Open-Source Repositories Intelligence Scraper",
+  "description": "Search and rank trending open-source GitHub repositories by topic, language, stars, and recent commits via GitHub Search API — ideal for AI radar dashboards, deal sourcing, and developer newsletters.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

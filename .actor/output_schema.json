@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "GitHub OSS Radar Output",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "GitHub Trending AI & OSS Overview",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

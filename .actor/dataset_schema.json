@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "GitHub Trending AI & OSS Overview",
+      "transformation": {
+        "fields": [
+          "rank",
+          "full_name",
+          "language",
+          "stars",
+          "forks",
+          "open_issues",
+          "license",
+          "pushed_at",
+          "html_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "rank": { "label": "Rank", "format": "number" },
+          "full_name": { "label": "Repository", "format": "text" },
+          "language": { "label": "Language", "format": "text" },
+          "stars": { "label": "Stars", "format": "number" },
+          "forks": { "label": "Forks", "format": "number" },
+          "open_issues": { "label": "Open Issues", "format": "number" },
+          "license": { "label": "License", "format": "text" },
+          "pushed_at": { "label": "Last Push", "format": "text" },
+          "html_url": { "label": "GitHub URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

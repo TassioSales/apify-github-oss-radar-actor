@@ -1,0 +1,44 @@
+{
+  "title": "GitHub Trending AI & OSS Radar Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "GitHub Search Query",
+      "type": "string",
+      "description": "GitHub repository search query (e.g. 'topic:ai-agent stars:>500' or 'mcp server stars:>100').",
+      "editor": "textfield",
+      "default": "topic:ai-agent stars:>500"
+    },
+    "language": {
+      "title": "Optional Programming Language",
+      "type": "string",
+      "description": "Optional language filter such as python, typescript, or rust.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "sort": {
+      "title": "Sort Order",
+      "type": "string",
+      "description": "Ranking sort field supported by GitHub Search API.",
+      "editor": "select",
+      "enum": ["stars", "updated", "forks"],
+      "default": "updated"
+    },
+    "maxRepos": {
+      "title": "Max Repositories",
+      "type": "integer",
+      "description": "Maximum repositories to fetch (1 to 100).",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "githubToken": {
+      "title": "Optional GitHub Token",
+      "type": "string",
+      "description": "Optional personal access token to increase GitHub API rate limits.",
+      "editor": "textfield",
+      "default": ""
+    }
+  }
+}
